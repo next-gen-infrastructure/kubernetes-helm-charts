@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.1.1](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/common-6.1.0...common-6.1.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **common:** keep DNS to a host-network node-local cache in Cilium's DNS proxy ([7fc933b](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/7fc933b231df3bc156b3ad28b33851084cdea5ac))
+* **common:** keep DNS to a host-network node-local cache in Cilium's DNS proxy ([82f5d40](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/82f5d409ef072bab72cd293ed91d4908051d6fb4))
+
 ## [6.1.0](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/common-6.0.0...common-6.1.0) (2026-11-16)
 
 

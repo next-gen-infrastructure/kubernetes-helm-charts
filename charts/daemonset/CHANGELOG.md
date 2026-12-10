@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.1.1](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/daemonset-6.1.0...daemonset-6.1.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **common:** keep DNS to a host-network node-local cache in Cilium's DNS proxy ([7fc933b](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/7fc933b231df3bc156b3ad28b33851084cdea5ac))
+* **deployment,statefulset,daemonset,cronjobs:** allowDNS also covers a host-network node-local DNS cache ([bb9da00](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/bb9da009d6f26658355ba1a43e64d4a547daa427))
+
 ## [6.1.0](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/daemonset-6.0.0...daemonset-6.1.0) (2026-11-16)
 
 
