@@ -179,6 +179,17 @@ extraIngress / extraEgress are raw rules in the native format of the kind.
       rules:
         dns:
           - matchPattern: "*"
+  {{- /* A node-local DNS cache on the host network (NodeLocal DNSCache on its link-local IP) has the host identity.
+  The same DNS rule keeps those queries in Cilium's DNS proxy, which toFQDNs needs to learn the IPs of allowed names. */}}
+- toEntities:
+    - host
+  toPorts:
+    - ports:
+        - port: "53"
+          protocol: ANY
+      rules:
+        dns:
+          - matchPattern: "*"
   {{- end }}
   {{- with $fqdns }}
 - toFQDNs:
