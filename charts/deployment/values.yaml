@@ -374,7 +374,7 @@ networkPolicy:
   ## @param networkPolicy.allowedNamespaces Additional namespaces allowed to reach the pods
   ##
   allowedNamespaces: []
-  ## @param networkPolicy.egress.allowDNS Allow DNS to kube-dns when egress is restricted
+  ## @param networkPolicy.egress.allowDNS Allow DNS to kube-dns when egress is restricted (with cilium, also to a node-local DNS cache on the host network)
   ## @param networkPolicy.egress.fqdns Hostnames pods may reach, e.g. ["api.stripe.com", "*.amazonaws.com"]. Cilium only
   ##
   egress:

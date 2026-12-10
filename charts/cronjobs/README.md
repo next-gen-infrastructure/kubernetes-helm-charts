@@ -106,13 +106,13 @@ Kubernetes Cron Jobs
 
 ### Network policy
 
-| Name                            | Description                                                                                      | Value   |
-| ------------------------------- | ------------------------------------------------------------------------------------------------ | ------- |
-| `networkPolicy.enabled`         | Create a network policy for the pods                                                             | `false` |
-| `networkPolicy.cilium`          | Render a CiliumNetworkPolicy (cilium.io/v2) instead of a NetworkPolicy. Requires the Cilium CRDs | `true`  |
-| `networkPolicy.egress.allowDNS` | Allow DNS to kube-dns when egress is restricted                                                  | `true`  |
-| `networkPolicy.egress.fqdns`    | Hostnames pods may reach, e.g. ["api.stripe.com", "*.amazonaws.com"]. Cilium only                | `[]`    |
-| `networkPolicy.extraEgress`     | Raw egress rules in the native format of the selected kind (supports templating)                 | `[]`    |
+| Name                            | Description                                                                                                       | Value   |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------- |
+| `networkPolicy.enabled`         | Create a network policy for the pods                                                                              | `false` |
+| `networkPolicy.cilium`          | Render a CiliumNetworkPolicy (cilium.io/v2) instead of a NetworkPolicy. Requires the Cilium CRDs                  | `true`  |
+| `networkPolicy.egress.allowDNS` | Allow DNS to kube-dns when egress is restricted (with cilium, also to a node-local DNS cache on the host network) | `true`  |
+| `networkPolicy.egress.fqdns`    | Hostnames pods may reach, e.g. ["api.stripe.com", "*.amazonaws.com"]. Cilium only                                 | `[]`    |
+| `networkPolicy.extraEgress`     | Raw egress rules in the native format of the selected kind (supports templating)                                  | `[]`    |
 
 ### Cronjobs configuration
 

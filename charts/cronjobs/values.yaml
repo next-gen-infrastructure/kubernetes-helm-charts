@@ -284,7 +284,7 @@ networkPolicy:
   ## @param networkPolicy.cilium Render a CiliumNetworkPolicy (cilium.io/v2) instead of a NetworkPolicy. Requires the Cilium CRDs
   ##
   cilium: true
-  ## @param networkPolicy.egress.allowDNS Allow DNS to kube-dns when egress is restricted
+  ## @param networkPolicy.egress.allowDNS Allow DNS to kube-dns when egress is restricted (with cilium, also to a node-local DNS cache on the host network)
   ## @param networkPolicy.egress.fqdns Hostnames pods may reach, e.g. ["api.stripe.com", "*.amazonaws.com"]. Cilium only
   ##
   egress:
