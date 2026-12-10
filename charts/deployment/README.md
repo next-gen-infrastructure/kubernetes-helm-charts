@@ -166,7 +166,7 @@ Typical microservice chart. Supports Ingress controller, horizontal-scalable con
 | `networkPolicy.allowSameNamespace`                | Allow traffic from the release namespace                                                                                                       | `true`    |
 | `networkPolicy.allowPodSelectors`                 | Pods of the release namespace allowed in, as label maps, e.g. [{app.kubernetes.io/name: frontend}]. Used only when allowSameNamespace is false | `[]`      |
 | `networkPolicy.allowedNamespaces`                 | Additional namespaces allowed to reach the pods                                                                                                | `[]`      |
-| `networkPolicy.egress.allowDNS`                   | Allow DNS to kube-dns when egress is restricted                                                                                                | `true`    |
+| `networkPolicy.egress.allowDNS`                   | Allow DNS to kube-dns when egress is restricted (with cilium, also to a node-local DNS cache on the host network)                              | `true`    |
 | `networkPolicy.egress.fqdns`                      | Hostnames pods may reach, e.g. ["api.stripe.com", "*.amazonaws.com"]. Cilium only                                                              | `[]`      |
 | `networkPolicy.extraIngress`                      | Raw ingress rules in the native format of the selected kind (supports templating)                                                              | `[]`      |
 | `networkPolicy.extraEgress`                       | Raw egress rules in the native format of the selected kind (supports templating)                                                               | `[]`      |
