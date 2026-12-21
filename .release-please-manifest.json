@@ -5,6 +5,6 @@
   "charts/daemonset": "6.1.1",
   "charts/deployment": "6.1.1",
   "charts/namespace": "5.1.1",
-  "charts/statefulset": "6.1.1",
+  "charts/statefulset": "6.2.0",
   "charts/vaultsecrets": "5.0.0"
 }
