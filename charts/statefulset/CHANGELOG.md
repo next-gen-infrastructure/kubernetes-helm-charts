@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.3.0](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/statefulset-6.2.0...statefulset-6.3.0) (2026-12-21)
+
+
+### Features
+
+* **statefulset:** inheritEnv for init and sidecar containers ([f9a265e](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/f9a265e208046bb4d3bb0be78dc5ca52f0f84a2d))
+* **statefulset:** inheritEnv for init and sidecar containers ([264e7f6](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/264e7f68504e79a1dc991cf03a21bc2d6ec1c102))
+
 ## [6.2.0](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/statefulset-6.1.1...statefulset-6.2.0) (2026-12-21)
 
 
