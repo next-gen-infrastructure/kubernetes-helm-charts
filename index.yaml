@@ -3034,6 +3034,25 @@ entries:
     version: 1.1.0
   statefulset:
   - apiVersion: v2
+    created: "2026-12-21T15:18:02.440830002Z"
+    dependencies:
+    - name: common
+      repository: file://../common
+      version: '>=2.0.0'
+    description: Typical StateFul Set application
+    digest: a61dda84802612c6e3350a2eb394322827f2fce31f68be931c8a7ceb628795d4
+    home: https://next-gen-infrastructure.github.io/kubernetes-helm-charts
+    maintainers:
+    - name: Alexander Dobrodey
+      url: https://github.com/ADobrodey
+    name: statefulset
+    sources:
+    - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/tree/main/charts/statefulset
+    type: application
+    urls:
+    - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/releases/download/statefulset-6.2.0/statefulset-6.2.0.tgz
+    version: 6.2.0
+  - apiVersion: v2
     created: "2026-12-10T22:37:50.289431358Z"
     dependencies:
     - name: common
@@ -3946,4 +3965,4 @@ entries:
     urls:
     - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/releases/download/vaultsecrets-1.0.0/vaultsecrets-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-10T22:37:50.287213953Z"
+generated: "2026-12-21T15:18:02.438095537Z"
