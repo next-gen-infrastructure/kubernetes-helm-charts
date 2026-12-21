@@ -72,11 +72,18 @@ Generate Secrets based on Vault secrets.
 
 {{/*
 Merge the parent's env into a sub-container's env (sub-container wins). Returns YAML.
-Inherited vaultSecret entries keep pointing at the parent's secret.
+Inherited vaultSecret entries keep pointing at the parent's secret. Inherited env.values are templated here, in the
+parent's scope, so `{{ .Values.replicaCount }}` means the same as in the main container; the sub-container's own
+env.values are templated later, in its own scope.
 {{- include "common.envvar.inherit" (dict "parent" $ "child" .) -}}
 */}}
 {{- define "common.envvar.inherit" -}}
 {{- $env := deepCopy (default (dict) .parent.Values.env) -}}
+{{- $values := dict -}}
+{{- range $key, $value := default (dict) $env.values -}}
+{{- $_ := set $values $key (include "common.tplvalues.render" (dict "value" $value "context" $.parent)) -}}
+{{- end -}}
+{{- if $values }}{{- $_ := set $env "values" $values -}}{{- end -}}
 {{- range $key, $value := default (dict) $env.vaultSecret -}}
 {{- $_ := set $value "secretName" (printf "%s-vault" (include "common.names.fullname" $.parent)) -}}
 {{- end -}}
