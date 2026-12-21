@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.1.2](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/common-6.1.1...common-6.1.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* **common:** render inherited env values in the parent's scope ([5f51112](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/5f51112e59b9b5ceef124362f5062c8d88c8c772))
+* inheritEnv renders inherited values in the parent's scope, no ExternalSecret for inheriting containers ([6879711](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/687971124b820bbac59b55f598febac6d1a9f313))
+
 ## [6.1.1](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/common-6.1.0...common-6.1.1) (2026-12-10)
 
 

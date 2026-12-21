@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.3.1](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/statefulset-6.3.0...statefulset-6.3.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deployment,statefulset:** don't create ExternalSecrets for inheriting containers ([059b33e](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/059b33eaf7ffc63511061005242c7cd4be8e5559))
+* inheritEnv renders inherited values in the parent's scope, no ExternalSecret for inheriting containers ([6879711](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/687971124b820bbac59b55f598febac6d1a9f313))
+
 ## [6.3.0](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/statefulset-6.2.0...statefulset-6.3.0) (2026-12-21)
 
 
