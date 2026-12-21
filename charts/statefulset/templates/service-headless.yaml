@@ -5,15 +5,14 @@ metadata:
   name: {{ template "common.ingress.serviceName" . }}-headless
   namespace: {{ .Release.Namespace }}
   labels: {{ include "common.labels.standard" . | nindent 4 }}
+  {{- if .Values.service.annotations }}
   annotations:
-    {{- if .Values.service.annotations }}
-    {{- include "common.tplvalues.render" ( dict "value" .Values.service.annotations "context" $ ) | nindent 4 }}
-    {{- end }}
-    service.alpha.kubernetes.io/tolerate-unready-endpoints: "true"
-
+  {{- include "common.tplvalues.render" ( dict "value" .Values.service.annotations "context" $ ) | nindent 4 }}
+  {{- end }}
 spec:
   type: ClusterIP
   clusterIP: None
+  publishNotReadyAddresses: {{ .Values.service.publishNotReadyAddresses }}
   ports:
     {{- range $key, $value := default (dict) .Values.service.ports }}
     - name: {{ $key }}

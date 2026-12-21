@@ -502,6 +502,13 @@ service:
   ## @param service.annotations Service annotations
   ##
   annotations: {}
+  ## @param service.publishNotReadyAddresses Publish not-ready pods in the headless Service
+  ##
+  publishNotReadyAddresses: true
+  headless:
+    ## @param service.headless.governing Use the headless Service as the StatefulSet's serviceName (per-pod DNS)
+    ##
+    governing: false
 ## @section Container liveness configuration.
 ## Ref: https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-probes/#configure-probes
 ##
