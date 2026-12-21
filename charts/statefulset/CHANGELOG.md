@@ -1,5 +1,13 @@
 # Changelog
 
+## [6.2.0](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/statefulset-6.1.1...statefulset-6.2.0) (2026-12-21)
+
+
+### Features
+
+* **statefulset:** per-pod DNS through the headless Service, all ports on the ClusterIP Service ([b38ec21](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/b38ec21dc0bd78f2e13a7779adf1cee6db05666f))
+* **statefulset:** per-pod DNS through the headless Service, all ports on the ClusterIP Service ([c861967](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/commit/c8619672bf965c2dbbbb6bbfe653076f0f8aeae0))
+
 ## [6.1.1](https://github.com/next-gen-infrastructure/kubernetes-helm-charts/compare/statefulset-6.1.0...statefulset-6.1.1) (2026-12-10)
 
 
