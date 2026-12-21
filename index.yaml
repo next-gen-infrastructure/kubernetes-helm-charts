@@ -4,6 +4,29 @@ entries:
   - annotations:
       category: Infrastructure
     apiVersion: v2
+    created: "2026-12-21T16:02:49.516947586Z"
+    description: A Library Helm Chart for grouping common logic between charts. This
+      chart is not deployable by itself.
+    digest: dacbebf87c9a2551cd8357f65bcb388ed2c2834075e06ae428afc947049e9ff6
+    home: https://next-gen-infrastructure.github.io/kubernetes-helm-charts
+    keywords:
+    - common
+    - helper
+    - template
+    - function
+    maintainers:
+    - name: Alexander Dobrodey
+      url: https://github.com/ADobrodey
+    name: common
+    sources:
+    - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/tree/main/charts/common
+    type: library
+    urls:
+    - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/releases/download/common-6.1.2/common-6.1.2.tgz
+    version: 6.1.2
+  - annotations:
+      category: Infrastructure
+    apiVersion: v2
     created: "2026-12-10T22:37:45.822721653Z"
     description: A Library Helm Chart for grouping common logic between charts. This
       chart is not deployable by itself.
@@ -1890,6 +1913,26 @@ entries:
     version: 1.1.0
   deployment:
   - apiVersion: v2
+    created: "2026-12-21T16:02:51.053468434Z"
+    dependencies:
+    - name: common
+      repository: file://../common
+      version: '>=4.10.1'
+    description: Typical microservice chart. Supports Ingress controller, horizontal-scalable
+      containers
+    digest: 74a4a64b275adf93a3f94019715d4ca3db180e357cdfa8c831d4b31653a2a2e8
+    home: https://next-gen-infrastructure.github.io/kubernetes-helm-charts
+    maintainers:
+    - name: Alexander Dobrodey
+      url: https://github.com/ADobrodey
+    name: deployment
+    sources:
+    - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/tree/main/charts/deployment
+    type: application
+    urls:
+    - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/releases/download/deployment-6.1.2/deployment-6.1.2.tgz
+    version: 6.1.2
+  - apiVersion: v2
     created: "2026-12-10T22:37:49.178634978Z"
     dependencies:
     - name: common
@@ -3034,6 +3077,25 @@ entries:
     version: 1.1.0
   statefulset:
   - apiVersion: v2
+    created: "2026-12-21T16:02:52.52429699Z"
+    dependencies:
+    - name: common
+      repository: file://../common
+      version: '>=2.0.0'
+    description: Typical StateFul Set application
+    digest: 290a1e4ff075c1082fd7aaf43af5bf315c69edc8db8dd93435293edd712ec528
+    home: https://next-gen-infrastructure.github.io/kubernetes-helm-charts
+    maintainers:
+    - name: Alexander Dobrodey
+      url: https://github.com/ADobrodey
+    name: statefulset
+    sources:
+    - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/tree/main/charts/statefulset
+    type: application
+    urls:
+    - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/releases/download/statefulset-6.3.1/statefulset-6.3.1.tgz
+    version: 6.3.1
+  - apiVersion: v2
     created: "2026-12-21T15:24:36.729236338Z"
     dependencies:
     - name: common
@@ -3984,4 +4046,4 @@ entries:
     urls:
     - https://github.com/next-gen-infrastructure/kubernetes-helm-charts/releases/download/vaultsecrets-1.0.0/vaultsecrets-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-21T15:24:36.72644078Z"
+generated: "2026-12-21T16:02:52.522013994Z"
