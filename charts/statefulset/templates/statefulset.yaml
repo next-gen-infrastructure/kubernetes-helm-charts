@@ -14,7 +14,11 @@ metadata:
 spec:
   revisionHistoryLimit: {{ .Values.revisionHistoryLimit }}
   {{- if .Values.service.enabled }}
+  {{- if .Values.service.headless.governing }}
+  serviceName: {{ include "common.ingress.serviceName" . }}-headless
+  {{- else }}
   serviceName: {{ include "common.names.fullname" . }}
+  {{- end }}
   {{- end }}
   replicas: {{ .Values.replicaCount }}
   selector:

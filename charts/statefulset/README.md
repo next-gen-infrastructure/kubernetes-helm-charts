@@ -202,15 +202,17 @@ Typical StateFul Set application
 
 ### Configuration of the service
 
-| Name                               | Description                                                     | Value       |
-| ---------------------------------- | --------------------------------------------------------------- | ----------- |
-| `service.enabled`                  | If service should be created to expose Pod.                     | `true`      |
-| `service.name`                     | If you need to specify a service's name.                        | `""`        |
-| `service.type`                     | Type of the service. One of ClusterIP, NodePort, LoadBalancer.  | `ClusterIP` |
-| `service.ports`                    | Configuration of the service ports                              | `{}`        |
-| `service.healthCheckPath`          | default HTTP Health check for container liveness and readiness. | `/`         |
-| `service.loadBalancerSourceRanges` | Address(es) that are allowed when service is LoadBalancer       | `[]`        |
-| `service.annotations`              | Service annotations                                             | `{}`        |
+| Name                               | Description                                                             | Value       |
+| ---------------------------------- | ----------------------------------------------------------------------- | ----------- |
+| `service.enabled`                  | If service should be created to expose Pod.                             | `true`      |
+| `service.name`                     | If you need to specify a service's name.                                | `""`        |
+| `service.type`                     | Type of the service. One of ClusterIP, NodePort, LoadBalancer.          | `ClusterIP` |
+| `service.ports`                    | Configuration of the service ports                                      | `{}`        |
+| `service.healthCheckPath`          | default HTTP Health check for container liveness and readiness.         | `/`         |
+| `service.loadBalancerSourceRanges` | Address(es) that are allowed when service is LoadBalancer               | `[]`        |
+| `service.annotations`              | Service annotations                                                     | `{}`        |
+| `service.publishNotReadyAddresses` | Publish not-ready pods in the headless Service                          | `true`      |
+| `service.headless.governing`       | Use the headless Service as the StatefulSet's serviceName (per-pod DNS) | `false`     |
 
 ### Container liveness configuration.
 
